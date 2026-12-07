@@ -1,0 +1,428 @@
+{
+ "start": "2026-12-07T10:00:53.694Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-07T10:04:57.251Z",
+   "mode": "manual",
+   "status": "error",
+   "fails": 0,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-07T10:25:55.161Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 53,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-07T10:33:11.642Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 11,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-07T10:37:35.469Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 4,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": ".output/public/index.html",
+  "url": null,
+  "root": ".output/public",
+  "kind": "software",
+  "category": "pengaduan, aduan, aksesibilitas",
+  "primary": "Coba buat aduan",
+  "rounds": 3,
+  "start": "2026-12-07T10:00:53.694Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "fp": "6a2f955854fc859b",
+ "page": ".output/public/index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "section-height",
+    "where": "section#cara-kerja \"Alur pengaduanAduan dimulai dari cerita \"",
+    "msg": "the section is 911px tall (1 screens), 11px over one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#cara-kerja \"Alur pengaduanAduan dimulai dari cerita \"",
+     "#cara-kerja section.section.workflow-section \"Alur pengaduanAduan dimulai dari\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#aksesibilitas \"Pengaturan aksesibilitasGunakan chat den\"",
+    "msg": "the section starts at 2711px, 11px below the screen grid (3 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#aksesibilitas \"Pengaturan aksesibilitasGunakan chat den\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "div:nth-of-type(1) > footer.closing.site-footer \"Setiap suara punya tempat.Coba sampaikan\"",
+    "msg": "the section starts at 3611px, 11px below the screen grid (4 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "div:nth-of-type(1) > footer.closing.site-footer \"Setiap suara punya tempat.Coba sampaikan\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div:nth-of-type(1) \"Lewati ke konten utamaaduan_netraDemoCar\"",
+    "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div:nth-of-type(1) \"Lewati ke konten utamaaduan_netraDemoCar\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#cara-kerja section.section.workflow-section \"Alur pengaduanAduan dimulai dari\"",
+    "msg": "framed, 77px of #aksesibilitas section.section.access-section \"Pengaturan aksesibilitasGunakan \" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#cara-kerja section.section.workflow-section \"Alur pengaduanAduan dimulai dari\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "nav",
+    "where": "div:nth-of-type(1) > header.nav.nav-centre > div.wrap.nav__bar > a.brand.nav__logo \"aduan_netra\"",
+    "msg": "the nav is lopsided: its first item starts 7px inside the content's edge (80px), while its last ends on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#beranda \"Pengaduan warga Makassar.\"",
+    "msg": "pictures, effects and mocks cover 15% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#aksesibilitas \"Pengaturan aksesibilitas\"",
+    "msg": "pictures, effects and mocks cover 25% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headings",
+    "where": "li:nth-of-type(1) > div.rounded-xl.border > div.flex.flex-col > h3.font-semibold.leading-none \"Cerita dan lokasi\"",
+    "msg": "the card title \"Cerita dan lokasi\" names no product, part, place or section (2 card titles like it) (and 1 more like it: \"Progres tiket\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "div.hero-text > div.hero__c > div.hero-actions > a.inline-flex.items-center:nth-of-type(2) \"Lihat cara kerja\"",
+    "msg": "\"Lihat cara kerja\" does not start with a verb (book, buy, try, start, get, see...) (and 2 more like it: \"Coba dengan suara\", \"Coba cek progres\")",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tilt",
+    "where": "h2#closing-heading > span.mo-w:nth-of-type(2) > span.mo-c:nth-of-type(4) > span.mo-i \"r\"",
+    "msg": "rotated 9.7° (inside a held section or scroll scene, whose motion --quick does not check)",
+    "fix": "set it straight",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tilt",
+    "where": "h2#closing-heading > span.mo-w:nth-of-type(2) > span.mo-c:nth-of-type(5) > span.mo-i \"a\"",
+    "msg": "rotated -15.5° (inside a held section or scroll scene, whose motion --quick does not check)",
+    "fix": "set it straight",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#beranda / section#coba-asisten",
+    "msg": "95px between these sections, -53% against the median 203px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.nav.nav-centre > div.wrap.nav__bar > nav.desktop-nav > a.nav-link:nth-of-type(1) \"Demo\"",
+    "msg": "\"Demo\" opens a section headed \"Chat pengaduan\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.nav.nav-centre > div.wrap.nav__bar > nav.desktop-nav > a.nav-link:nth-of-type(2) \"Cara kerja\"",
+    "msg": "\"Cara kerja\" opens a section headed \"Alur pengaduan\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "div:nth-of-type(1) > header.nav.nav-centre",
+    "msg": "the nav stays on screen with 3 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "div:nth-of-type(1) > header.nav.nav-centre > div.wrap.nav__bar > a.skip-link:nth-of-type(1) \"Lewati ke konten utama\"",
+    "msg": "the first Tab stop is \"Lewati ke konten utama\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "div:nth-of-type(1) > header.nav.nav-centre > div.wrap.nav__bar > a.inline-flex.items-center:nth-of-type(3) \"coba buat aduan\"",
+    "msg": "\"coba buat aduan\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "split-pair",
+    "where": "div:nth-of-type(1) > footer.closing.site-footer > div.wrap.footer-wrap > div.closing-layout \"Setiap suara punya tempat.Coba sampaikan\"",
+    "msg": "the two columns of the split start 38px apart at the top: a split's columns are top-aligned, 8px either way (it is in a scroll scene: told as a WARN) (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#coba-asisten / section#cara-kerja",
+    "msg": "123px between these sections, -26% against the median 167px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#cara-kerja / section#aksesibilitas",
+    "msg": "uneven space at the edge of a band: 59px outside its edge, 108px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "proximity",
+    "where": "section#beranda > div.wrap.hero-layout > div.hero-text > div.hero-visual.hero__window \"Kota Makassar Pengaduan warga Makassar. \"",
+    "msg": "stacked at this width, the visual starts 14px under the text and buttons above it (\"Kota Makassar Pengaduan warga \"): it reads glued to them",
+    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-rhythm",
+    "msg": "every sentence about 9 words long (spread 3.9)",
+    "fix": "let length follow meaning: one sentence a section may run long (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "(the copy)",
+    "exact": false
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 78,
+   "layout": 14
+  }
+ },
+ "open": [
+  {
+   "check": "section-height",
+   "where": "section#cara-kerja \"Alur pengaduanAduan dimulai dari cerita \"",
+   "msg": "the section is 911px tall (1 screens), 11px over one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#cara-kerja \"Alur pengaduanAduan dimulai dari cerita \"",
+    "#cara-kerja section.section.workflow-section \"Alur pengaduanAduan dimulai dari\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#aksesibilitas \"Pengaturan aksesibilitasGunakan chat den\"",
+   "msg": "the section starts at 2711px, 11px below the screen grid (3 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#aksesibilitas \"Pengaturan aksesibilitasGunakan chat den\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "div:nth-of-type(1) > footer.closing.site-footer \"Setiap suara punya tempat.Coba sampaikan\"",
+   "msg": "the section starts at 3611px, 11px below the screen grid (4 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "div:nth-of-type(1) > footer.closing.site-footer \"Setiap suara punya tempat.Coba sampaikan\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#cara-kerja section.section.workflow-section \"Alur pengaduanAduan dimulai dari\"",
+   "msg": "framed, 77px of #aksesibilitas section.section.access-section \"Pengaturan aksesibilitasGunakan \" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#cara-kerja section.section.workflow-section \"Alur pengaduanAduan dimulai dari\""
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "container-edges",
+   "where": "div:nth-of-type(1) \"Lewati ke konten utamaaduan_netraDemoCar\"",
+   "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div:nth-of-type(1) \"Lewati ke konten utamaaduan_netraDemoCar\""
+   ],
+   "reason": "Elemen yang ditandai adalah root hidrasi Nuxt. Header, main, dan footer merupakan anak langsung root tersebut tanpa pembungkus layout tambahan."
+  }
+ ],
+ "warnCount": 18,
+ "note": "consistency.mjs could not walk 1440, 390; check.mjs could not run (exit 2: check: timed out)",
+ "at": "2026-12-07T10:37:35.470Z",
+ "roundKey": "6a2f955854fc859b:0b2064b2",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "openTold": true
+}

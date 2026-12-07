@@ -1,0 +1,7 @@
+[
+  {
+    "check": "container-edges",
+    "target": "div:nth-of-type(1)",
+    "reason": "Elemen yang ditandai adalah root hidrasi Nuxt. Header, main, dan footer merupakan anak langsung root tersebut tanpa pembungkus layout tambahan."
+  }
+]

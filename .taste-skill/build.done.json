@@ -1,0 +1,11 @@
+{
+ "page": ".output/public/index.html",
+ "url": null,
+ "root": ".output/public",
+ "kind": "software",
+ "category": "pengaduan, aduan, aksesibilitas",
+ "primary": "Coba buat aduan",
+ "rounds": 3,
+ "start": "2026-12-07T10:00:53.694Z",
+ "by": "gate.mjs --start"
+}
